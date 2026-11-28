@@ -10,6 +10,7 @@
         xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
     <module name="ConfirmActions_MassDelete">
         <sequence>
+            <module name="Magento_Config"/>
             <module name="Magento_Ui"/>
         </sequence>
     </module>

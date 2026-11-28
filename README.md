@@ -41,9 +41,9 @@ action.
   supported by your Magento release. Magento 2.4.9 uses PHP 8.5 in Adobe's
   [system requirements](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements).
 
-Versions 1.1.1 and 1.2.0 were tested in the Magento Open Source 2.4.9 Admin
-product grid on PHP 8.5, including double confirmation, typed confirmation for
-large selections, and **Select All**.
+Versions 1.1.1, 1.2.0 and 1.3.0 were tested in the Magento Open Source 2.4.9
+Admin product grid on PHP 8.5, including double confirmation, typed
+confirmation for large selections, and **Select All**.
 
 ## Installation
 
@@ -159,11 +159,17 @@ key protections remain responsible for authorising the delete request.
 
 ## Support
 
-For optional release and compatibility updates or setup help,
-[register this module](https://www.williamjameswright.co.uk/magento-modules/confirm-delete-actions#register-module).
-Installation and use do not require registration. Magento's product grid has the
-same link and can prefill the installed module version. The form asks for an
-email address and lets you include a store URL if you want to.
+Open **Stores → Configuration → William James Wright → Module Registration** in
+Default Config to see your installed William James Wright modules. You can
+[register several modules together](https://www.williamjameswright.co.uk/magento-modules#register-modules)
+with one email address. If available, the Admin links prefill Composer versions.
+The site receives your email and any store URL you provide only on submission.
+
+Registration is required for
+[direct setup and compatibility support](https://www.williamjameswright.co.uk/magento-modules?purpose=support&module=confirm-delete-actions#register-modules).
+You can register as part of your first request or use your existing registration
+email. The safety checks work as soon as you enable the module. The product-grid
+link remains available for single-module registration and release updates.
 
 Report bugs or request enhancements through
 [GitHub Issues](https://github.com/will-wright1/magento2-confirm-actions/issues).
