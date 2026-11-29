@@ -20,6 +20,7 @@ class InstalledModules
         'category-sorting' => ['Category Sorting', 'Willwright_CategorySorting', 'willwright/module-category-sorting'],
         'review-automation' => ['Review Automation', 'ReviewAutomation_Reviews', 'review-automation/magento2-reviews'],
         'product-feed' => ['Product Feed', 'MageProductFeed_MerchantFeed', 'will-wright1/magento2-product-feed'],
+        'customer-garage' => ['Customer Garage', 'Automotive_Garage', 'will-wright1/module-garage'],
     ];
 
     /** @var FullModuleList */
